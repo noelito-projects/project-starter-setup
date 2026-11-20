@@ -43,7 +43,7 @@
 <dt>What it gives you</dt>
 <dd>Claude asks you before any step that would change what real people see, and helpers working for Claude are refused outright.</dd>
 <dt>What it adds to your project</dt>
-<dd>It adds 12 files, and switches on 1 guard.</dd>
+<dd>It adds 13 files, and switches on 1 guard.</dd>
 <dt>It brings with it</dt>
 <dd>Nothing beyond what is always included.</dd>
 </dl>
@@ -85,7 +85,7 @@
 <dt>What it gives you</dt>
 <dd>Every guard understands each step the same way, so none of them is fooled by a step another one would catch.</dd>
 <dt>What it adds to your project</dt>
-<dd>It adds 1 file.</dd>
+<dd>It adds 2 files.</dd>
 <dt>It brings with it</dt>
 <dd>Nothing beyond what is always included.</dd>
 </dl>
@@ -113,7 +113,7 @@
 <dt>What it gives you</dt>
 <dd>The checks that prove each feature works can run in your project without touching your real files.</dd>
 <dt>What it adds to your project</dt>
-<dd>It adds 8 files.</dd>
+<dd>It adds 10 files.</dd>
 <dt>It brings with it</dt>
 <dd>Nothing beyond what is always included.</dd>
 </dl>
@@ -141,7 +141,7 @@
 <dt>What it gives you</dt>
 <dd>A command slipped in by a harmful package or another program is named, and the work is not shared, before it can run again each time the project is opened.</dd>
 <dt>What it adds to your project</dt>
-<dd>It adds 11 files and 1 folder, and switches on 1 check.</dd>
+<dd>It adds 12 files and 1 folder, and switches on 1 check.</dd>
 <dt>It brings with it</dt>
 <dd>Nothing beyond what is always included.</dd>
 </dl>
@@ -171,7 +171,7 @@
 <dt>What it gives you</dt>
 <dd>Claude does not stop halfway and wait. It stops only when it says, in plain words, what blocks everything that is left.</dd>
 <dt>What it adds to your project</dt>
-<dd>It adds 4 files, and switches on 1 guard.</dd>
+<dd>It adds 4 files, and switches on 1 check and 1 guard.</dd>
 <dt>It brings with it</dt>
 <dd><ul>
 <li><a href="#plan-archive">The plan and its archive</a></li>
@@ -311,7 +311,7 @@
 <dt>What it gives you</dt>
 <dd>A broken convention in a document is caught before it is saved, so nobody has to remember every rule.</dd>
 <dt>What it adds to your project</dt>
-<dd>It adds 19 files and 1 folder, and switches on 1 check.</dd>
+<dd>It adds 21 files and 1 folder, and switches on 1 check.</dd>
 <dt>It brings with it</dt>
 <dd><ul>
 <li><a href="#session-start">A summary at the start of each session</a></li>
@@ -404,7 +404,7 @@
 <dt>What it gives you</dt>
 <dd>Large plans move faster and cost less, because each helper sees only its own piece and every claim is checked before it is accepted.</dd>
 <dt>What it adds to your project</dt>
-<dd>It adds 4 files and 1 folder.</dd>
+<dd>It adds 5 files and 1 folder.</dd>
 <dt>It brings with it</dt>
 <dd><ul>
 <li><a href="#plan-archive">The plan and its archive</a></li>
@@ -413,6 +413,7 @@
 <li><a href="#message-catalogs">Words kept in one place</a></li>
 <li><a href="#proof-and-push-gate">Proof before sharing</a></li>
 <li><a href="#wait-for-agent">Waiting for a helper to finish</a></li>
+<li><a href="#watch-a-job">Watching a long job</a></li>
 <li><a href="#validate-input">Checking what comes in</a></li>
 </ul></dd>
 </dl>
@@ -428,6 +429,26 @@
 <dd>It adds 3 files.</dd>
 <dt>It brings with it</dt>
 <dd><ul>
+<li><a href="#validate-input">Checking what comes in</a></li>
+</ul></dd>
+</dl>
+</section>
+<section class="feature" id="watch-a-job">
+<h3>Watching a long job</h3>
+<dl>
+<dt>What it is for</dt>
+<dd>It waits on a long job running in the background, such as the checks before work is shared, and says how it got on, a line for each part.</dd>
+<dt>What it gives you</dt>
+<dd>Nobody pays a model to read the output, a quiet job is told apart from a finished one, and progress shows while you watch only when you ask for it.</dd>
+<dt>What it adds to your project</dt>
+<dd>It adds 3 files.</dd>
+<dt>It brings with it</dt>
+<dd><ul>
+<li><a href="#plan-archive">The plan and its archive</a></li>
+<li><a href="#work-measurements">Measuring the work</a></li>
+<li><a href="#progress-pages">Progress pages</a></li>
+<li><a href="#message-catalogs">Words kept in one place</a></li>
+<li><a href="#proof-and-push-gate">Proof before sharing</a></li>
 <li><a href="#validate-input">Checking what comes in</a></li>
 </ul></dd>
 </dl>
@@ -844,9 +865,18 @@
 <dt>What it gives you</dt>
 <dd>You hear in plain words what an update brings before deciding, and your own changes are kept.</dd>
 <dt>What it adds to your project</dt>
-<dd>It adds 4 files and 1 folder.</dd>
+<dd>It adds 7 files and 1 folder.</dd>
 <dt>It brings with it</dt>
-<dd>Nothing beyond what is always included.</dd>
+<dd><ul>
+<li><a href="#session-start">A summary at the start of each session</a></li>
+<li><a href="#plan-archive">The plan and its archive</a></li>
+<li><a href="#work-measurements">Measuring the work</a></li>
+<li><a href="#progress-pages">Progress pages</a></li>
+<li><a href="#message-catalogs">Words kept in one place</a></li>
+<li><a href="#editor-settings">Editor settings</a></li>
+<li><a href="#validate-input">Checking what comes in</a></li>
+<li><a href="#feature-list">The list of features</a></li>
+</ul></dd>
 </dl>
 </section>
 <section class="feature" id="validate-input">
@@ -1207,7 +1237,7 @@
 <dt>What it gives you</dt>
 <dd>Pages that print centered, with front and back lined up, checked on real PDF files.</dd>
 <dt>What it adds to your project</dt>
-<dd>It adds 1 folder.</dd>
+<dd>It adds 1 file and 1 folder.</dd>
 <dt>It brings with it</dt>
 <dd><ul>
 <li><a href="#message-catalogs">Words kept in one place</a></li>
