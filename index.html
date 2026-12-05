@@ -263,11 +263,12 @@ inside it a new, empty folder for your project, using small letters and
 dashes instead of spaces. Any short name will do, even before your idea has a
 name, and it can be changed later; your project on GitHub takes the same
 name. For example: <code>C:\Users\&lt;your name&gt;\dev\family-recipes</code> on Windows, or
-<code>family-recipes</code> in <code>dev</code> in your home folder on a Mac or on Linux. Not in
-<strong>Documents</strong> or on the <strong>Desktop</strong>: Windows guards those folders against
-programs it does not recognize, and OneDrive or iCloud may copy them to the
-internet as they change, so the tools Claude uses fail there in ways that
-look like mistakes.</p>
+<code>family-recipes</code> in <code>dev</code> in your home folder on a Mac or on Linux. Already
+have work for it in a folder of its own? Move that folder into <code>dev</code> and use
+it instead: Claude keeps everything in it. Not in <strong>Documents</strong> or on the
+<strong>Desktop</strong>: Windows guards those folders against programs it does not
+recognize, and OneDrive or iCloud may copy them to the internet as they
+change, so the tools Claude uses fail there in ways that look like mistakes.</p>
 <ul>
 <li><p><strong>On Windows:</strong> open <strong>File Explorer</strong>, the yellow folder icon in the bar
 along the bottom of the screen. Click the bar at the top of its window that
@@ -441,12 +442,14 @@ one-time code that you show me; make my own private repository from
 App Architect, named exactly like this open folder, with &quot;gh repo create&quot;
 and &quot;--template noelito-projects/app-architect --private&quot;; clone it into
 this open folder itself with &quot;gh repo clone&quot;, giving &quot;.&quot; as the folder, so
-that nothing has to be moved (if the folder is not empty, fetch the
-repository into it without moving or deleting what is already here); then
-tell me to close Visual Studio Code completely and open it again, so that it
-sees the new tools, and then to start a new conversation in this folder and
-type &quot;continue with the plan&quot; there, so that the project&#39;s own instructions
-and safety checks are on from its first question.</code></pre>
+that nothing has to be moved (this folder may already hold work of mine
+without a .git folder, and that is fine: then fetch the repository into it,
+and follow App Architect&#39;s own kickoff steps for a folder that already holds
+work, read from what you fetched, so that nothing of mine is moved or
+deleted); then tell me to close Visual Studio Code completely and open it
+again, so that it sees the new tools, and then to start a new conversation
+in this folder and type &quot;continue with the plan&quot; there, so that the
+project&#39;s own instructions and safety checks are on from its first question.</code></pre>
 <h2 id="if-something-goes-wrong">If something goes wrong</h2>
 <ul>
 <li><strong>Claude asks you to wait</strong> because you have used your plan&#39;s share for now:
